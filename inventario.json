@@ -1,0 +1,302 @@
+{
+  "bmp580": {
+    "title": "Presión y temperatura",
+    "desc": "Del monitor serie a la altitud estimada. Aprende a ajustar el QNH y a interpretar por qué cambia la lectura.",
+    "url": "https://tecnologiaingenieria.wordpress.com/2026/11/10/cansat-2-bmp580/",
+    "zip": "practicas-bmp580.zip",
+    "examples": [
+      {
+        "title": "Lectura de datos en monitor serie",
+        "path": "bmp580_01_lectura_de_datos_en_monitor_serie.ino",
+        "headers": [
+          "Wire.h",
+          "Adafruit_BMP5xx.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/10/cansat-2-bmp580/#lectura-de-datos-en-monitor-serie"
+      },
+      {
+        "title": "Lectura de datos en OLED",
+        "path": "bmp580_02_lectura_de_datos_en_oled.ino",
+        "headers": [
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "math.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/10/cansat-2-bmp580/#lectura-de-datos-en-oled"
+      },
+      {
+        "title": "OLED con ajuste del QNH local (práctica)",
+        "path": "bmp580_03_oled_con_ajuste_del_qnh_local_practica.ino",
+        "headers": [
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "math.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/10/cansat-2-bmp580/#oled-con-ajuste-del-qnh-local-practica"
+      }
+    ]
+  },
+  "bmi323": {
+    "title": "Aceleración y giro",
+    "desc": "Identifica el chip del GY-601N1, reconoce sus ejes, calibra el giroscopio y combina la IMU con el barómetro.",
+    "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/",
+    "zip": "practicas-bmi323.zip",
+    "examples": [
+      {
+        "title": "Identificación del chip en el GY-601N1",
+        "path": "bmi323_01_identificacion_del_chip_en_el_gy_601n1.ino",
+        "headers": [
+          "Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/#identificacion-del-chip-en-el-gy-601n1"
+      },
+      {
+        "title": "Monitor serie: Primera lectura en los ejes",
+        "path": "bmi323_02_monitor_serie_primera_lectura_en_los_ejes.ino",
+        "headers": [
+          "Wire.h",
+          "math.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/#monitor-serie-primera-lectura-en-los-ejes"
+      },
+      {
+        "title": "Sólo OLED: Reconoder los ejes",
+        "path": "bmi323_03_solo_oled_reconoder_los_ejes.ino",
+        "headers": [
+          "Wire.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/#solo-oled-reconoder-los-ejes"
+      },
+      {
+        "title": "Sólo OLED: Ajustar a cero el giroscopio",
+        "path": "bmi323_04_solo_oled_ajustar_a_cero_el_giroscopio.ino",
+        "headers": [
+          "Wire.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/#solo-oled-ajustar-a-cero-el-giroscopio"
+      },
+      {
+        "title": "Integración de BMP580 y GY601N1",
+        "path": "bmi323_05_integracion_de_bmp580_y_gy601n1.ino",
+        "headers": [
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "math.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/#integracion-de-bmp580-y-gy601n1"
+      },
+      {
+        "title": "KRONOS Flight Display",
+        "path": "bmi323_06_kronos_flight_display.ino",
+        "headers": [
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "math.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/#kronos-flight-display"
+      }
+    ]
+  },
+  "dfplayer": {
+    "title": "Audio con DFPlayer Mini",
+    "desc": "Reproduce las primeras pistas de Lázaro y prueba avisos según el estado de los sensores.",
+    "url": "https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-dfplayer-mini/",
+    "zip": "practicas-dfplayer.zip",
+    "examples": [
+      {
+        "title": "Primera reproducción desde la Heltec",
+        "path": "dfplayer_01_primera_reproduccion_desde_la_heltec.ino",
+        "headers": [
+          "Arduino.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-dfplayer-mini/#primera-reproduccion-desde-la-heltec"
+      },
+      {
+        "title": "Elegir frases y mostrar la orden en la OLED",
+        "path": "dfplayer_02_elegir_frases_y_mostrar_la_orden_en_la_oled.ino",
+        "headers": [
+          "Arduino.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-dfplayer-mini/#elegir-frases-y-mostrar-la-orden-en-la-oled"
+      },
+      {
+        "title": "Lázaro anuncia que los sensores están listos",
+        "path": "dfplayer_03_lazaro_anuncia_que_los_sensores_estan_listos.ino",
+        "headers": [
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h",
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "GY601N1.h",
+          "math.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-dfplayer-mini/#lazaro-anuncia-que-los-sensores-estan-listos"
+      },
+      {
+        "title": "Avisos de Láraro",
+        "path": "dfplayer_04_avisos_de_lararo.ino",
+        "headers": [
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h",
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "GY601N1.h",
+          "math.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-dfplayer-mini/#avisos-de-lararo"
+      }
+    ]
+  },
+  "gnss": {
+    "title": "GNSS MAX-M10S",
+    "desc": "Empieza por tramas NMEA y termina con coordenadas en pantalla y avisos de pérdida o recuperación de posición.",
+    "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/",
+    "zip": "practicas-gnss.zip",
+    "examples": [
+      {
+        "title": "Escuchar los mensajes NMEA",
+        "path": "gnss_01_escuchar_los_mensajes_nmea.ino",
+        "headers": [
+          "HardwareSerial.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/#escuchar-los-mensajes-nmea"
+      },
+      {
+        "title": "Enviar una consulta al GPS por RX",
+        "path": "gnss_02_enviar_una_consulta_al_gps_por_rx.ino",
+        "headers": [
+          "Arduino.h",
+          "HardwareSerial.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/#enviar-una-consulta-al-gps-por-rx"
+      },
+      {
+        "title": "Interpretar coordenadas en el Monitor Serie",
+        "path": "gnss_03_interpretar_coordenadas_en_el_monitor_serie.ino",
+        "headers": [
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/#interpretar-coordenadas-en-el-monitor-serie"
+      },
+      {
+        "title": "Coordenadas en la OLED",
+        "path": "gnss_04_coordenadas_en_la_oled.ino",
+        "headers": [
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/#coordenadas-en-la-oled-1"
+      },
+      {
+        "title": "Escuchar a Lázaro cuando obtiene, pierde y recupera la posición",
+        "path": "gnss_05_escuchar_a_lazaro_cuando_obtiene_pierde_y_recupera_l.ino",
+        "headers": [
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/#escuchar-a-lazaro-cuando-obtiene-pierde-y-recupera-la-posicion"
+      }
+    ]
+  },
+  "microsd": {
+    "title": "Registro en microSD",
+    "desc": "Comprueba lectura y escritura, registra GPS y después reúne GNSS, barómetro e IMU en un CSV.",
+    "url": "https://tecnologiaingenieria.wordpress.com/2026/12/15/cansat-2-microsd/",
+    "zip": "practicas-microsd.zip",
+    "examples": [
+      {
+        "title": "Comprobar lectura y escritura",
+        "path": "microsd_01_comprobar_lectura_y_escritura.ino",
+        "headers": [
+          "Arduino.h",
+          "HT_SSD1306Wire.h",
+          "SPI.h",
+          "SD.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/15/cansat-2-microsd/#comprobar-lectura-y-escritura"
+      },
+      {
+        "title": "Registrar el GPS con OLED y audio",
+        "path": "microsd_02_registrar_el_gps_con_oled_y_audio.ino",
+        "headers": [
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h",
+          "SPI.h",
+          "SD.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/15/cansat-2-microsd/#registrar-el-gps-con-oled-y-audio"
+      },
+      {
+        "title": "Registrar GPS, BMP580 y BMI323",
+        "path": "microsd_03_registrar_gps_bmp580_y_bmi323.ino",
+        "headers": [
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "GY601N1.h",
+          "math.h",
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h",
+          "SPI.h",
+          "SD.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/15/cansat-2-microsd/#registrar-gps-bmp580-y-bmi323"
+      }
+    ]
+  },
+  "ws2812": {
+    "title": "Indicador WS2812",
+    "desc": "Prueba el indicador luminoso, simula los estados en OLED e integra el LED en las comprobaciones del equipo.",
+    "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-ws2812/",
+    "zip": "practicas-ws2812.zip",
+    "examples": [
+      {
+        "title": "Indicador de encendido",
+        "path": "ws2812_01_indicador_de_encendido.ino",
+        "headers": [
+          "Adafruit_NeoPixel.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-ws2812/#indicador-de-encendido"
+      },
+      {
+        "title": "Aprender las señales con la OLED",
+        "path": "ws2812_02_aprender_las_senales_con_la_oled.ino",
+        "headers": [
+          "Indicador.h",
+          "HT_SSD1306Wire.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-ws2812/#aprender-las-senales-con-la-oled"
+      },
+      {
+        "title": "Indicador conectado a las comprobaciones reales",
+        "path": "ws2812_03_indicador_conectado_a_las_comprobaciones_reales.ino",
+        "headers": [
+          "Indicador.h",
+          "Wire.h",
+          "Adafruit_BMP5xx.h",
+          "GY601N1.h",
+          "math.h",
+          "HardwareSerial.h",
+          "HT_TinyGPS++.h",
+          "HT_SSD1306Wire.h",
+          "SPI.h",
+          "SD.h"
+        ],
+        "url": "https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-ws2812/#indicador-conectado-a-las-comprobaciones-reales"
+      }
+    ]
+  }
+}
