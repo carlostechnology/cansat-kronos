@@ -14,6 +14,20 @@ KRONOS es un CanSat educativo que recoge datos atmosféricos y de movimiento, ob
 - BMP580, GY-601N1 con BMI323 y GNSS MAX-M10S
 - OLED integrada, microSD, DFPlayer Mini y WS2812
 
+## 📚 Tutoriales del blog
+
+**[Ver los tutoriales en la web de KRONOS](https://carlostechnology.github.io/cansat-kronos/#tutoriales)** · [Índice y orden de trabajo](docs/tutoriales.md)
+
+- [Cirkit Designer](https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-cirkit-designer/)
+- [BMP580](https://tecnologiaingenieria.wordpress.com/2026/11/10/cansat-2-bmp580/)
+- [BMI323 (GY-601N1)](https://tecnologiaingenieria.wordpress.com/2026/11/24/cansat-2-sensor-inercial-bmi323/)
+- [GPS MAX-M10S](https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-gps-max-m-10s/)
+- [Adafruit microSD](https://tecnologiaingenieria.wordpress.com/2026/12/15/cansat-2-microsd/)
+- [DFPlayer Mini](https://tecnologiaingenieria.wordpress.com/2026/12/01/cansat-2-dfplayer-mini/)
+- [LED WS2812](https://tecnologiaingenieria.wordpress.com/2026/12/11/cansat-2-ws2812/)
+- [Diseño industrial](https://tecnologiaingenieria.wordpress.com/2026/10/26/cansat-2-diseno-industrial/)
+- [Insignia de misión](https://tecnologiaingenieria.wordpress.com/2026/11/03/cansat-2-insignia/)
+
 ## 📁 Estructura
 
 | Carpeta | Contenido |
